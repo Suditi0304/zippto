@@ -51,3 +51,14 @@ streamlit run dashboard/app.py
 
 ## Publish
 Push this repository to a new **public** GitHub repository. Then deploy `dashboard/app.py` using Streamlit Community Cloud, selecting this repository and the `main` branch. The dashboard must be opened in an incognito browser to verify public access before submission.
+
+## Final Deliverables
+
+### 1. Live Dashboard
+https://zippto-fhwbuxppprfpkdkjyaz75h.streamlit.app
+
+### 2. Final CFO Report
+[View Zippto Night Owl CFO Report](https://drive.google.com/file/d/1mYw7eSz18WYP4UDyHUmCN5HeNrdOzeCE/view?usp=sharing)
+
+### 3. GitHub Repository
+https://github.com/Suditi0304/zippto
