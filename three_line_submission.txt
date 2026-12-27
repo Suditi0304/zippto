@@ -1,0 +1,3 @@
+Cleaned and analysed 340,000+ order records across four cities, handling duplicates, test orders, inconsistent city names and mixed UTC/IST timestamps.
+Built SQL-based business metrics covering GMV, AOV, delivery performance, repeat customers, refunds, contribution margin and free-delivery experiment performance.
+Found that night delivery drives repeat behaviour and a 14.85% uplift in orders per assigned user, but loses ₹24.36 per order. Identified city-level profitability gaps and recommended targeted operational improvements.
